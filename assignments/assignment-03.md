@@ -2,7 +2,7 @@
 
 ## Assignment #03 - *Room Digital Twin* 
 
-v0.9.0-20251112
+v1.0.0-20261201
  
 We want to develop an IoT system to realise a simple *digital twin* of a room.
 
